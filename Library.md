@@ -23,3 +23,18 @@ If you need to delete carts (and have the rights for it), check the boxes on the
 
 ## Edit and view cart
 To edit and view cart just click on the cart number for that cart to go to the cart page.
+
+# Cart
+![Skärmbild från 2024-02-24 15-09-49](https://github.com/olsson82/rivendellweb/assets/122672087/ce3631c6-77eb-4d2f-93a0-be5a16bc280f)
+
+The Cart page is where you change your cart and cut settings. Some parts is not possible to change just like in Rivendell cart edit.
+
+## Cut Section
+![Skärmbild från 2024-02-24 15-10-47](https://github.com/olsson82/rivendellweb/assets/122672087/5bcfc41d-1478-4f73-a9bb-d5e4196a0541)
+
+The cut section in cart is where you adjust and change the cuts in a cart. A cart can hold more than one cut. You can edit cut data, import new audio to cut, add new cut, remove cut and listen to a cut.
+
+## Listen to cut
+![Skärmbild från 2024-02-24 15-15-27](https://github.com/olsson82/rivendellweb/assets/122672087/1238a589-a907-459c-9b73-b1d5ce472742)
+
+It is possible to listen to cut, in the action menu on selected cut you can select listen to load that cut to listen to in the browser.
