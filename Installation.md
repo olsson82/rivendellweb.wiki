@@ -1,0 +1,37 @@
+This is a walkthru on how you install it on your rivendell machine. Please note that this guide is for Debian based distros. Installation on server for other distros may not be the same. 
+
+## Install dependies
+
+### Apache
+Sins apache is installed during installation you don’t need to do it. 
+
+If not install it with `sudo apt install apache2`.
+
+### PHP
+We need php and regular php modules:
+
+`sudo apt install php php-{common,mysql,xml,xmlrpc,curl,gd,imagick,cli,dev,imap,mbstring,opcache,soap,zip,intl}  -y`
+
+### FFMPEG
+For the moment we need ffmpeg to check the length of audio files. So install it also.
+
+`sudo apt install ffmpeg`
+
+## Install system
+Now we are going to install the system.
+Start by login to root user: `su -l`
+
+Go to apache folder: `cd /var/www/html` and remove the index file: `rm index.html`
+
+### Recommended way
+Download and unpack the file from latest release inside html folder.
+
+### Not recommended way
+Clone the repository inside html folder. **Not recommended as it is under development and can have lot of changes.**
+
+### Data folder
+Chmod the data folder so it get read and write access.
+
+## Run the installer
+Open the browser and go to your rivendell machine, and the installation will start.
+**No files need to be modified on the system**
