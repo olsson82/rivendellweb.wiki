@@ -41,7 +41,12 @@ During the installation you need to enter a username for system admin rights. Th
 
 You can add more admins after installation is done.
 
-System settings are stored in a json file in data directory, where also log edit make json file during edit of logs, and password reset are store info.
+### SMTP Settings
+The SMTP settings are used to be able to send out email. Right now it is only used for password reset.
+
+### Settings file
+
+System settings are stored in a json file in data directory, where also log edit make json file during edit of logs, and password reset are store info. This solution is so we don’t modify rivendell database with anything more.
 
 ## Reverse Proxy
 Recommended to use a reverse proxy for your machine, you also need to have https support. This system is tested and will work with cloudflare and also support there upload limit of 100 mb for free user. All uploads uses chunk to split larger files to speed up uploads.
