@@ -19,6 +19,7 @@ For the moment we need ffmpeg to check the length of audio files. So install it 
 
 ## Install system
 Now we are going to install the system.
+
 Start by login to root user: `su -l`
 
 Go to apache folder: `cd /var/www/html` and remove the index file: `rm index.html`
@@ -33,6 +34,8 @@ Clone the repository inside html folder. **Not recommended as it is under develo
 Chmod the data folder so it get read and write access.
 
 ## Run the installer
+<img src="https://github.com/olsson82/rivendellweb/assets/122672087/b6ec3a83-d54c-4639-acec-f1c4178a2bee" height="400" width="400" >
+
 Open the browser and go to your rivendell machine, and the installation will start.
 **No files need to be modified on the system**
 
