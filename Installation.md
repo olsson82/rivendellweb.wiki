@@ -36,5 +36,12 @@ Chmod the data folder so it get read and write access.
 Open the browser and go to your rivendell machine, and the installation will start.
 **No files need to be modified on the system**
 
+### Admin user
+During the installation you need to enter a username for system admin rights. This is a regular user that gets admin rights for **Rivendell Web Broadcast** also maby in future possible to change other functions in rivendell that are admin functions.
+
+You can add more admins after installation is done.
+
+System settings are stored in a json file in data directory, where also log edit make json file during edit of logs, and password reset are store info.
+
 ## Reverse Proxy
 Recommended to use a reverse proxy for your machine, you also need to have https support. This system is tested and will work with cloudflare and also support there upload limit of 100 mb for free user. All uploads uses chunk to split larger files to speed up uploads.
