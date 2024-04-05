@@ -35,3 +35,6 @@ Chmod the data folder so it get read and write access.
 ## Run the installer
 Open the browser and go to your rivendell machine, and the installation will start.
 **No files need to be modified on the system**
+
+## Reverse Proxy
+Recommended to use a reverse proxy for your machine, you also need to have https support. This system is tested and will work with cloudflare and also support there upload limit of 100 mb for free user. All uploads uses chunk to split larger files to speed up uploads.
