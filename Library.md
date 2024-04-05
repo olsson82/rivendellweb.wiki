@@ -6,7 +6,7 @@ The library is where you will find all your carts. You can select how many carts
 If you would like to edit a cart, you can click on the cart number or the pencil in the action section of that cart. You can edit both audio carts and macro carts.
 
 ### Delete Cart
-To delete a cart you click on the red button with an x on in the action section of that cart. You will need to confirm that you are going to delete that cart.
+To delete a cart you click on the red button with an x on in the action section of that cart. You will need to confirm that you are going to delete that cart. You can delete multiple cart by check the checkboxes and click on the Delete Selected button that will be avalible.
 
 ### Import Music
 <img src="https://github.com/olsson82/rivendellweb/assets/122672087/6fb0a0f1-24e4-4ed8-970c-9772ac570c7b" align="left" height="350" width="500"> To import music, click on import music button in library and a new window will show. Start by set the options you will use during the upload and drop music files in the blue section or click on it to select music files. You can select 200 each time and they will be imported one by one to the library.
