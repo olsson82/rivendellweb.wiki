@@ -50,3 +50,8 @@ System settings are stored in a json file in data directory, where also log edit
 
 ## Reverse Proxy
 Recommended to use a reverse proxy for your machine, you also need to have https support. This system is tested and will work with cloudflare and also support there upload limit of 100 mb for free user. All uploads uses chunk to split larger files to speed up uploads.
+
+## Updates
+In admin dashboard you will get information when there is an update, update will only inform about new updates from release. Download the latest release and update files in your html directory. Clear your cache to remove old js files incase them has been updated.
+
+If needed an update guide will show for you.
