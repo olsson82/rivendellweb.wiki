@@ -26,7 +26,8 @@ Shortcuts is Play/Pause: Space, Forvard: Right Arrow, Backwards: Left Arrow, Tal
 The green button will import audio to that cut. Set the settings on the audio and drop audio file or click in the blue section to select audio file to import.
 
 ### Export Audio
-![Skärmbild från 2024-04-05 17-44-53](https://github.com/olsson82/rivendellweb/assets/122672087/6cf84fca-baf9-4d0f-9235-69b867bcd12a)
+![Skärmbild från 2024-04-06 05-23-57](https://github.com/olsson82/rivendellweb/assets/122672087/b14a0184-fb1a-4782-9362-5dd7fdd2dee5)
+
 
 The yellow button will allow you to export the cut to an audio file. Set your settings you will use and click on export button. A new window will popup and the audio will start to download.
 
