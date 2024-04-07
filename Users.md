@@ -17,5 +17,8 @@ If you set to yes, the user can manage users.
 ### Set Messages
 If you set to yes, the user can update message that will show on the user dashboard.
 
+### Manage Hosts
+This allow the user to manage admin function for your hosts
+
 ### Set system
 If you set to yes, the user can update system settings.
