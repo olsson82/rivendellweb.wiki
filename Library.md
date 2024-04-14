@@ -19,3 +19,8 @@ When you have import everything just press the close button do close that window
 ![Skärmbild från 2024-04-05 17-20-09](https://github.com/olsson82/rivendellweb/assets/122672087/211e280e-9504-4430-bfee-bb90c1033d33)
 
 To add a new cart, click on the add cart button, a new window will open. Select in what group to create cart in and also if it's an audio or macro cart to add.
+
+### Multi edit carts
+![Skärmbild från 2024-04-14 15-48-43](https://github.com/olsson82/rivendellweb/assets/122672087/c04c8d42-d915-4dc6-be6d-7383ecf7c52f)
+
+You can multi edit carts by check the checkboxes on the carts. A new button will be avalible to you where you can open the multi edit window. Empty fields will not do any changes on a cart.
