@@ -7,6 +7,28 @@ Sins apache is installed during installation you don’t need to do it.
 
 If not install it with `sudo apt install apache2`.
 
+### mod_rewrite
+
+You need mod_rewrite setup in apache for this to work. To do so first activate it:
+
+`sudo a2enmod rewrite`
+
+And then you need to modify apache config to allow use of .htaccess files:
+
+Open up the config file:
+`sudo nano /etc/apache2/apache2.conf`
+
+And find to set AllowOverride All :
+`<Directory /var/www>        
+Options Indexes FollowSymLinks MultiViews
+        AllowOverride All
+        Require all granted
+</Directory>`
+
+And then do a restart:
+
+`sudo systemctl apache2 restart`
+
 ### PHP
 We need php and regular php modules:
 
